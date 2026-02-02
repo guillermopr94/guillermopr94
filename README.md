@@ -29,7 +29,7 @@ I am passionate about integrating **Generative AI** into production workflows.
 
 - [**Adventure Forge**](https://github.com/guillermopr94/adventure-forge): AI-driven interactive storytelling platform with dynamic narrative and image generation.
 - [**Galactic Conquest**](https://github.com/guillermopr94/galactic-conquest): Space-themed procedural deckbuilder roguelike leveraging AI for card generation.
-- [**Crearte es Arte**](https://github.com/guillermopr94/crearesarte): End-to-end e-commerce solution for artisan crafts.
+- [**Crear es Arte**](https://github.com/guillermopr94/crearesarte): End-to-end e-commerce solution for artisan crafts.
 
 ---
 
