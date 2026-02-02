@@ -1,4 +1,4 @@
-# Hi there, I'm Guillermo Pérez Ruiz 👋
+# Hi there, I'm Guillermo Pérez Ruiz 👋 
 
 **Tech Lead (Hands-On) / Senior Full-Stack Engineer** specializing in platform modernization, scalable cloud architectures, and advanced automation.
 
