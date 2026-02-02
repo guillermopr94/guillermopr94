@@ -6,7 +6,7 @@
 
 ### 🚀 Professional Impact
 
-- **Tech Lead @ MAHLE SmartBike Systems:** Driving the digital ecosystem transformation. Migrated legacy systems to **AWS ECS (Fargate)** and specialized in **Electron** applications for hardware manufacturing (CAN bus/UDS).
+- **Tech Lead:** Driving digital ecosystem transformations at scale. Specialized in migrating legacy systems to **AWS ECS (Fargate)** and building industrial **Electron** applications (CAN bus/UDS).
 - **QA-DevOps & Full-Stack @ Inditex:** Established global quality standards and CI/CD automation across thousands of repositories. Led the development of the company-wide **Application Discovery Platform**.
 - **Base in Excellence:** Grew in high-demand international environments at **Cognizant**, delivering microservices for major European banking institutions.
 
